@@ -5,5 +5,5 @@ Nosso grande objetivo com esse sistema é desenvolver algo simples e modesto, qu
 
 Para visualizar a documentação, consulte:
 <br>
-*[Arquitetura](https://github.com/AbnerSantos25/ProjetoCalendario/wiki/Arquitetura)
+* [Arquitetura](https://github.com/AbnerSantos25/ProjetoCalendario/wiki/Arquitetura)
 
