@@ -1,1 +1,1 @@
-teste
+O objetivo com esse sistema é desenvolver algo simples e modesto, que entrega com clareza as funções necessárias para ter uma agenda funcional. Diante de vários software disponíveis hoje, Os disponíveis não tem algo bem "Direto ao ponto", sempre com muitos anúncios e bugs. Com base na "---agenda a ser usada como referencia--" , foi feito um projeto para implantar uma agenda mais completa e minimalista.
