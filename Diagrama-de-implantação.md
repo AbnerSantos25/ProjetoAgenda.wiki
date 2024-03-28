@@ -1,9 +1,9 @@
 +-----------------------------------------+
-|            Ambiente de Produção        |
+|            Ambiente de Produção         |
 |-----------------------------------------|
 |                                         |
 |   +---------------------+               |
-|   | Servidor de Aplicação|               |
+|   |Servidor de Aplicação|              |
 |   |---------------------|               |
 |   |    Agenda Web App   |               |
 |   |    (Frontend + API) |               |
