@@ -1,1 +1,1 @@
-casos de uso aqui
+[Casos de uso](https://github.com/AbnerSantos25/ProjetoAgenda/wiki/Casos-de-Uso#casos-de-uso)
