@@ -1,7 +1,6 @@
 
 Diagrama de implantação:
 
-Diagrama de casos de uso referentes ao requisito:
 
 Diagrama de classes e respectivo dicionário de dados:
 
