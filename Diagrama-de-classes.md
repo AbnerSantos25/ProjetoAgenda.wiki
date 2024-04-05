@@ -1,6 +1,6 @@
 Diagrama de classes e respectivo dicionário de dados:
 
-| Campo             |                                          |
+|                           |                                          |
 |-------------------|------------------------------------------|
 | Campo             | Id                                      |
 | Tipo de Dado     | Inteiro (int)                            |
