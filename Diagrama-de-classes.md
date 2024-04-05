@@ -8,7 +8,7 @@ Diagrama de classes e respectivo dicionário de dados:
 | Contacts    | List<Contact>| Não  | Não            | Não               | Lista de contatos associados ao livro de endereços. Cada contato é representado por um objeto da classe `Contact`. |
 
 
-#contact:
+# contact:
 
 | Campo       | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
 |-------------|--------------|------|----------------|-------------------|------------------------------------------------|
