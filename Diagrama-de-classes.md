@@ -1,7 +1,7 @@
 Diagrama de classes e respectivo dicionário de dados:
 
 
-|-------------------|------------------------------------------|
+|-------------------------------------------------------------|
 | Campo             | ID
 | Tipo de Dado     | Inteiro (int)                            |
 | Pode ser Nulo    | Não                                      |
