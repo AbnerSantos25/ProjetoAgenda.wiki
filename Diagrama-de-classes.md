@@ -15,3 +15,10 @@ Diagrama de classes e respectivo dicionário de dados:
 | Id          | GUID         | Não  | Sim (Exclusivo)| Não               | Identificador único do contato.               |
 | Name        | String       | Não  | Não            | Não               | Nome do contato.                              |
 | Phones      | List<Phone>  | Não  | Não            | Não               | Lista de telefones associados ao contato. Cada telefone é representado por um objeto da classe `Phone`. |
+
+Phone
+
+| Campo  | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
+|--------|--------------|------|----------------|-------------------|------------------------------------------------|
+| Number | String       | Não  | Não            | Não               | Número de telefone.                           |
+| Type   | PhoneType    | Não  | Não            | Não               | Tipo de telefone, conforme enumerado pela enumeração `PhoneType`. |
