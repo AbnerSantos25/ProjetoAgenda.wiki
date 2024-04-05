@@ -1,6 +1,6 @@
 Diagrama de classes e respectivo dicionário de dados:
 
-|       a      |                           a             |
+
 |-------------------|------------------------------------------|
 | Campo             | ID
 | Tipo de Dado     | Inteiro (int)                            |
@@ -9,3 +9,4 @@ Diagrama de classes e respectivo dicionário de dados:
 | Chave Estrangeira| Não                                      |
 | Outros           | Identidade (Início em 1, Incremento em 1)|
 | Descrição        | Armazena um identificador único para cada carro no sistema. |
+|-------------------|------------------------------------------|
