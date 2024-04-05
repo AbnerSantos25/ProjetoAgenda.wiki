@@ -24,7 +24,7 @@ Phone
 | Type   | PhoneType    | Não  | Não            | Não               | Tipo de telefone, conforme enumerado pela enumeração `PhoneType`. |
 
 
-Enum PhoneType
+# Enum PhoneType
 | Valor  | Descrição                              |
 |--------|----------------------------------------|
 | Home   | Telefone residencial                    |
