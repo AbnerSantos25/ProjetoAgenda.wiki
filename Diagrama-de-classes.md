@@ -22,3 +22,13 @@ Phone
 |--------|--------------|------|----------------|-------------------|------------------------------------------------|
 | Number | String       | Não  | Não            | Não               | Número de telefone.                           |
 | Type   | PhoneType    | Não  | Não            | Não               | Tipo de telefone, conforme enumerado pela enumeração `PhoneType`. |
+
+
+Enum PhoneType
+| Valor  | Descrição                              |
+|--------|----------------------------------------|
+| Home   | Telefone residencial                    |
+| Work   | Telefone do trabalho                    |
+| Mobile | Telefone móvel                          |
+| Other  | Outro tipo de telefone                  |
+
