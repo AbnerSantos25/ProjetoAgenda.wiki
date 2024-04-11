@@ -3,12 +3,12 @@ Os casos de uso descrevem o comportamento básico do sistema. Confira na imagem 
 +---------------------+
 |   Agenda Telefônica |
 +---------------------+
-|     Casos de Uso     |
+|     Casos de Uso    |
 +---------------------+
           |
 +---------v---------+
 |    Gerenciar      |
-|   Contatos       |
+|   Contatos        |
 +---------+---------+
           |
 +---------v---------+
