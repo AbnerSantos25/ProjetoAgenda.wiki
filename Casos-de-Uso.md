@@ -1,3 +1,4 @@
 Os casos de uso descrevem o comportamento básico do sistema. Confira na imagem abaixo.
 
-https://i.ibb.co/ngRdPNx/caso-de-uso.png
+
+![Diagrama de Casos de Uso.](https://i.ibb.co/ngRdPNx/caso-de-uso.png)
