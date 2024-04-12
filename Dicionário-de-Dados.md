@@ -6,11 +6,6 @@
 | UserName    | String       | Não  | Não            | Não               | Nome de usuário associado ao livro de endereços. |
 | Contacts    | List<Contact>| Não  | Não            | Não               | Lista de contatos associados ao livro de endereços. Cada contato é representado por um objeto da classe `Contact`. |
 
-
-# contact:
-
-| Campo       | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
-
 # Entity
 
 | Campo      | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                            |
@@ -18,6 +13,10 @@
 | Id         | GUID         | No   | Sim            | Não               | Identificador único da entidade      |
 
 
+
+# contact:
+
+| Campo       | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
 |-------------|--------------|------|----------------|-------------------|------------------------------------------------|
 | Id          | GUID         | Não  | Sim (Exclusivo)| Não               | Identificador único do contato.               |
 | Name        | String       | Não  | Não            | Não               | Nome do contato.                              |
