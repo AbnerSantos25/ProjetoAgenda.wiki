@@ -1,2 +1,2 @@
-Diagrama de classes e respectivo dicionário de dados:
+Diagrama de classes e requisitos Funcionais do sistema
 
