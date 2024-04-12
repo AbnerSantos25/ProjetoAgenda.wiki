@@ -10,6 +10,13 @@
 # contact:
 
 | Campo       | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
+
+# Entity
+
+| Campo      | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                            |
+|------------|--------------|------|----------------|-------------------|--------------------------------------|
+| Id         | GUID         | No   | Sim            | Não               | Identificador único da entidade      |
+
 |-------------|--------------|------|----------------|-------------------|------------------------------------------------|
 | Id          | GUID         | Não  | Sim (Exclusivo)| Não               | Identificador único do contato.               |
 | Name        | String       | Não  | Não            | Não               | Nome do contato.                              |
