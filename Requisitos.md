@@ -32,6 +32,7 @@
 
 ## Requisitos não Funcionais
 
+
 ### RNF01 - Linguagem de programação
 
 O sistema deve ser escrito na linguagem de programação C#, utilizando a versão 8.0.101 ou superior do .NET, e a interface visual com Blazor.
