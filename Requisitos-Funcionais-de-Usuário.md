@@ -9,6 +9,7 @@
 
 **Ator Principal:** Usuário
 
+
 ### 2. Visualizar Contato
 **Descrição:** Habilita o usuário a visualizar os detalhes de um contato específico. O usuário pode selecionar um contato da lista para ver todas as suas informações detalhadas. Este caso de uso é útil para conferir dados ou para escolher um contato antes de realizar outras operações como editar ou remover.
 
