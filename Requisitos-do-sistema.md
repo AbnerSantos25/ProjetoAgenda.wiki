@@ -5,7 +5,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 ![Diagrama de Classes.](https://i.ibb.co/1bLp0Cp/excluir2.png)
 
 ## Requisitos Funcionais
-
+Falta pegar com o THIAGO os requisitos funcionais do sistema. ----------------------------------------------<<<<<<<<<<<<<<<<<<<<
 
 
 ## Requisitos não Funcionais
