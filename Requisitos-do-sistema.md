@@ -6,18 +6,16 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ## Requisitos Funcionais
 
-
-|--------------------------|
-| **Função:** | Insere um novo contato na agenda. |
-| **Descrição:** | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não houver uma lista de contatos para esse Usuário, ele retorna uma exceção. |
-| **Entradas:** | Uma string userName e um objeto do tipo Contact. |
-| **Origem:** | Usuário. |
-| **Destino:** | |
-| **Ação:** | O Usuário indica que deseja inserir um novo contato em sua agenda telefônica. O sistema deve exibir um novo formulário, solicitando ao usuário que digite o nome do contato e o número a ser inserido. Ao clicar em um botão de inserção, o sistema verifica se as informações não são nulas e chama uma função para validar se esse número já está inserido na lista de contatos. Se for repetido, o sistema exibe uma mensagem informando-o, se ainda não tiver esse número, o sistema adiciona este número àquela lista de contatos. |
-| **Pré-Condição:** | O sistema deve estar em execução. |
-| **Pós-Condição:** | O sistema deve dar um feedback se o processo aconteceu com êxito ou se houve algum erro. |
-| **Efeitos Colaterais:** | Nenhum |
-
+| Função:      | Insere um novo contato na agenda.                                                                                                                                                                                                                       |
+|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição:   | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não haver uma lista de contato para esse Usuário, ele retorna uma exceção.                                                         |
+| Entradas:    | Uma string `userName` e um objeto do tipo `Contact`.                                                                                                                                                                                                           |
+| Origem:      | Usuário.                                                                                                                                                                                                                                                       |
+| Destino:     |                                                                                                                                                                                                                                                                |
+| Ação:        | O Usuário indica que deseja inserir um novo contato em sua agenda telefônica. O sistema deve exibir um novo formulário, solicitando ao usuário que digite o nome do contato e o número a ser inserido. Ao clicar em um botão de inserção, o sistema verifica se as informações não são nulas e chama uma função para validar se esse número já está inserido na lista de contatos. Se for repetido, o sistema exibe uma mensagem informando-o. Se ainda não houver esse número, o sistema adiciona este número àquela lista de contatos. |
+| Pré-Condição:| O sistema deve estar em execução.                                                                                                                                                                                                                              |
+| Pós-Condição:| O sistema deve dar um feedback se o processo aconteceu com êxito ou se houve algum erro.                                                                                                                                                                      |
+| Efeitos Colaterais: | Nenhum                                                                                                                                                                                                                                                        |
 
 
 
