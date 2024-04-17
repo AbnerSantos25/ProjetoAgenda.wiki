@@ -7,6 +7,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 ## Requisitos Funcionais
 
 
+|--------------------------|
 | **Função:** | Insere um novo contato na agenda. |
 | **Descrição:** | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não houver uma lista de contatos para esse Usuário, ele retorna uma exceção. |
 | **Entradas:** | Uma string userName e um objeto do tipo Contact. |
@@ -16,6 +17,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | **Pré-Condição:** | O sistema deve estar em execução. |
 | **Pós-Condição:** | O sistema deve dar um feedback se o processo aconteceu com êxito ou se houve algum erro. |
 | **Efeitos Colaterais:** | Nenhum |
+
 
 
 
