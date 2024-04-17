@@ -6,8 +6,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ## Requisitos Funcionais
 
-| RF01 – Adicionar Contato |
-|--------------------------|
+
 | **Função:** | Insere um novo contato na agenda. |
 | **Descrição:** | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não houver uma lista de contatos para esse Usuário, ele retorna uma exceção. |
 | **Entradas:** | Uma string userName e um objeto do tipo Contact. |
