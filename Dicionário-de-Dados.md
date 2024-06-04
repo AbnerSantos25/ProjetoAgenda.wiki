@@ -38,20 +38,6 @@
 | Mobile | Telefone móvel                          |
 | Other  | Outro tipo de telefone                  |
 
-# User
-
-| Campo      | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                            |
-|------------|--------------|------|----------------|-------------------|--------------------------------------|
-| Id         | GUID         | No   | Sim            | Não               | Identificador único da entidade      |
-| Name       | VARCHAR      | Não  | Não            | Não               | Nome do usuário                      |
-| Pasword    | VARCHAR      | Não  | Não            | Não               | Senha do usuário                     |
-
-# UserRequest
-
-| Campo      | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                  |
-|------------|--------------|------|----------------|-------------------|----------------------------|
-| Name       | VARCHAR      | Sim  | Não            | Não               | Nome do usuário (opcional) |
-| Password   | VARCHAR      | Sim  | Não            | Não               | Senha do usuário (opcional)|
 
 
 
