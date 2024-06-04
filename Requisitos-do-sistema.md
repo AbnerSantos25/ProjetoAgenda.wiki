@@ -2,7 +2,7 @@ Diagrama de classes e requisitos Funcionais do sistema
 
 A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
-![Diagrama de Classes.](https://i.ibb.co/jJsxpj8/excluir.png)
+![Diagrama de Classes.](https://i.ibb.co/NjnFS7p/Diagrama-De-Classes.png)
 
 ## Requisitos Funcionais
 ### RF01 - Adicionar Contato
