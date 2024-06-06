@@ -1,6 +1,7 @@
 ### Os casos de uso descrevem o comportamento básico do sistema. A figura abaixo exibe o diagrama de casos de uso do sistema.
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/XpPvd9F/Diagrama-Caso-De-Uso.png)
+![dIAGRAMA TESTE ](https://www.mermaidchart.com/raw/60436b36-73e7-4752-9b61-f408ae3c113c?theme=dark&version=v0.1&format=svg)
 
 ## Requisitos Funcionais
 ### RF01. Adicionar Contato
