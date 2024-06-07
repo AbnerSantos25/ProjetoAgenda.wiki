@@ -30,6 +30,8 @@
 
 ### RF06. Visualizar Agenda
 
+**Descrição** O usuário poderá visualizar todos contato de sua agenda ao clicar em agenda na barra lateral.
+
 
 
 **Ator Principal:** Usuário
