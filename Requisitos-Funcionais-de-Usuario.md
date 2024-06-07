@@ -28,6 +28,9 @@
 ### RF05. Remover Contato
 **Descrição:** Oferece ao usuário a opção de excluir um contato existente da agenda. Normalmente, o sistema solicita uma confirmação antes de proceder com a remoção para evitar exclusões acidentais.
 
+### RF06. Visualizar Agenda
+
+
 
 **Ator Principal:** Usuário
 
