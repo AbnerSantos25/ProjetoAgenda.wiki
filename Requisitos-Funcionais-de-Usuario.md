@@ -10,7 +10,7 @@
 **Ator Principal:** Usuário
 
 ### RF02. Validar Duplicidade
-![Diagrama de Casos de Uso.]()
+
 **Descrição:** Este caso de uso é invocado principalmente durante a adição ou edição de contatos. O sistema verifica se já existe um contato com informações semelhantes (como nome e número de telefone) na agenda. Se houver duplicidade, o sistema alerta o usuário e pode solicitar ação adicional, como a modificação das informações do contato ou a confirmação de que deseja manter os contatos duplicados.
 
 **Ator Principal:** Sistema (invocado pelo usuário indiretamente)
