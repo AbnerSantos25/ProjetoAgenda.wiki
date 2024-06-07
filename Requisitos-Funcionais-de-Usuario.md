@@ -4,8 +4,9 @@
 
 ## Requisitos Funcionais
 ### RF01. Adicionar Contato
-![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
+
 **Descrição:** Permite ao usuário inserir um novo contato na agenda telefônica. O usuário deve fornecer informações essenciais como nome, número de telefone, e possivelmente outros detalhes como e-mail, endereço, etc. Antes de adicionar o contato, o sistema pode invocar o caso de uso "Validar Duplicidade" para garantir que o contato não esteja duplicado na agenda.
+![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
 **Ator Principal:** Usuário
 
