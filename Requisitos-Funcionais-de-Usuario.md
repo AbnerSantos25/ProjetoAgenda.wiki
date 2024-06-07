@@ -1,14 +1,16 @@
 ### Os casos de uso descrevem o comportamento básico do sistema. A figura abaixo exibe o diagrama de casos de uso do sistema.
 
-![Diagrama de Casos de Uso.](https://i.ibb.co/XpPvd9F/Diagrama-Caso-De-Uso.png)
+![Diagrama de sequencia - Adicionar Contato](https://i.ibb.co/XpPvd9F/Diagrama-Caso-De-Uso.png)
 
 ## Requisitos Funcionais
 ### RF01. Adicionar Contato
+![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 **Descrição:** Permite ao usuário inserir um novo contato na agenda telefônica. O usuário deve fornecer informações essenciais como nome, número de telefone, e possivelmente outros detalhes como e-mail, endereço, etc. Antes de adicionar o contato, o sistema pode invocar o caso de uso "Validar Duplicidade" para garantir que o contato não esteja duplicado na agenda.
 
 **Ator Principal:** Usuário
 
 ### RF02. Validar Duplicidade
+![Diagrama de Casos de Uso.]()
 **Descrição:** Este caso de uso é invocado principalmente durante a adição ou edição de contatos. O sistema verifica se já existe um contato com informações semelhantes (como nome e número de telefone) na agenda. Se houver duplicidade, o sistema alerta o usuário e pode solicitar ação adicional, como a modificação das informações do contato ou a confirmação de que deseja manter os contatos duplicados.
 
 **Ator Principal:** Sistema (invocado pelo usuário indiretamente)
