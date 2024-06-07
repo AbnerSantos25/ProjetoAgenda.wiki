@@ -30,7 +30,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | **Pré-condição:**     | O contato deve existir na agenda.                                                                                                                                                               |
 | **Pós-condição:**     |                                                                                                                                                                                                 |
 | **Efeitos colaterais:**| O contato deve desaparecer da agenda.                                                                                                                                                          |
-
+![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
 
 ## Requisitos não Funcionais
