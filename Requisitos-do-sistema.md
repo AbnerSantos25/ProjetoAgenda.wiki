@@ -18,6 +18,8 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | Pós-Condição:| O sistema deve dar um feedback se o processo aconteceu com êxito ou se houve algum erro.                                                                                                                                                                      |
 | Efeitos Colaterais: | Caso o usuário não informe os dados em um formato correto, uma exceção será disparada e o programa será encerrado.                                                                                                                                                                                                                                                        |
 
+![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
+
 ## RF05 - Excluir contato
 
 | **Função:**           | Deletar contato                                                                                                                                                                                |
@@ -30,7 +32,6 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | **Pré-condição:**     | O contato deve existir na agenda.                                                                                                                                                               |
 | **Pós-condição:**     |                                                                                                                                                                                                 |
 | **Efeitos colaterais:**| O contato deve desaparecer da agenda.                                                                                                                                                          |
-![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
 
 ## Requisitos não Funcionais
