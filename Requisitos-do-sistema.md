@@ -18,18 +18,6 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | Pós-condição | O novo contato é adicionado à agenda.                  |
 | Efeitos colaterais | A agenda é atualizada com o novo contato.        |
 
-
-| Função:      | Insere um novo contato na agenda.                                                                                                                                                                                                                       |
-|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição:   | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não haver uma lista de contato para esse Usuário, ele retorna uma exceção.                                                         |
-| Entradas:    | Uma string `userName` e um objeto do tipo `Contact`.                                                                                                                                                                                                           |
-| Origem:      | Usuário.                                                                                                                                                                                                                                                       |
-| Destino:     |                                                                                                                                                                                                                                                                |
-| Ação:        | O Usuário indica que deseja inserir um novo contato em sua agenda telefônica. O sistema deve exibir um novo formulário, solicitando ao usuário que digite o nome do contato e o número a ser inserido. Ao clicar em um botão de inserção, o sistema verifica se as informações não são nulas e chama uma função para validar se esse número já está inserido na lista de contatos. Se for repetido, o sistema exibe uma mensagem informando-o. Se ainda não houver esse número, o sistema adiciona este número àquela lista de contatos. |
-| Pré-Condição:| O sistema deve estar em execução.                                                                                                                                                                                                                              |
-| Pós-Condição:| O sistema deve dar um feedback se o processo aconteceu com êxito ou se houve algum erro.                                                                                                                                                                      |
-| Efeitos Colaterais: | Caso o usuário não informe os dados em um formato correto, uma exceção será disparada e o programa será encerrado.                                                                                                                                                                                                                                                        |
-
 ![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
 ## RF02. Validar Duplicidade
@@ -83,16 +71,17 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ## RF05 - Excluir contato
 
-| **Função:**           | Deletar contato                                                                                                                                                                                |
-|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Descrição:**        | Deleta o contato se ele existir na lista de contatos.                                                                                                                                          |
-| **Entradas:**         | Id do contato.                                                                                                                                                                                  |
-| **Origem:**           | Usuário.                                                                                                                                                                                        |
-| **Destino:**          |                                                                                                                                                                                                 |
-| **Ação:**             | O usuário indica qual contato deseja excluir selecionando o botão de exclusão. Um id é passado para o método `RemoveContact`. Após isso, é validado se a agenda não está vazia e se este contato existe. Se as validações forem bem-sucedidas, o contato será removido. |
-| **Pré-condição:**     | O contato deve existir na agenda.                                                                                                                                                               |
-| **Pós-condição:**     |                                                                                                                                                                                                 |
-| **Efeitos colaterais:**| O contato deve desaparecer da agenda.                                                                                                                                                          |
+| Função       | Deletar contato                                        |
+|--------------|--------------------------------------------------------|
+| Descrição    | Solicita a confirmação do usuário para deletar o contato e, se confirmado, remove o contato da agenda. |
+| Entradas     | Um objeto do tipo Contact.                             |
+| Origem       | Usuário.                                               |
+| Destino      | Estrutura de dados (lista de contatos).                |
+| Ação         | O sistema exibe um diálogo de confirmação para o usuário. Se o usuário confirmar a exclusão, o sistema chama o método `RemoveContact` para deletar o contato da lista de contatos e atualiza a agenda. |
+| Pré-condição | O contato deve existir na agenda.                      |
+| Pós-condição | O contato é removido da agenda se existir na lista de contatos. |
+| Efeitos colaterais | O contato desaparece da agenda.                  |
+
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/qxgwD0J/Diagram-De-Sequencia-Remove-Contact.png)
 
