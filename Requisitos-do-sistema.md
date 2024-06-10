@@ -73,14 +73,15 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 | Função       | Deletar contato                                        |
 |--------------|--------------------------------------------------------|
-| Descrição    | Solicita a confirmação do usuário para deletar o contato e, se confirmado, remove o contato da agenda. |
-| Entradas     | Um objeto do tipo Contact.                             |
+| Descrição    | Solicita a confirmação do usuário para deletar o contato e, se confirmado, remove o contato da agenda. Caso o contato exista na lista de contatos, ele será removido.  |
+| Entradas     | Um objeto do tipo Contact e Guid contactId.            |
 | Origem       | Usuário.                                               |
 | Destino      | Estrutura de dados (lista de contatos).                |
-| Ação         | O sistema exibe um diálogo de confirmação para o usuário. Se o usuário confirmar a exclusão, o sistema chama o método `RemoveContact` para deletar o contato da lista de contatos e atualiza a agenda. |
-| Pré-condição | O contato deve existir na agenda.                      |
+| Ação         | O sistema exibe um diálogo de confirmação para o usuário. Se o usuário confirmar a exclusão, o sistema chama o método `RemoveContact` para deletar o contato da lista de contatos e atualiza a agenda. O sistema valida a existência do arquivo da agenda, verifica se o contato existe na agenda e o remove se encontrado, depois grava os dados atualizados no arquivo. |
+| Pré-condição | O arquivo da agenda deve existir e ser legível. O contato deve existir na agenda. |
 | Pós-condição | O contato é removido da agenda se existir na lista de contatos. |
 | Efeitos colaterais | O contato desaparece da agenda.                  |
+
 
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/qxgwD0J/Diagram-De-Sequencia-Remove-Contact.png)
