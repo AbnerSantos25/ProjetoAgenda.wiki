@@ -20,6 +20,20 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
+## RF02. Validar Duplicidade
+
+| Função      | Verificar duplicidade de número de celular |
+|-------------|--------------------------------------------|
+| Descrição   | Verifica se um número de celular já existe na lista de contatos, excluindo um contato específico. |
+| Entradas    | Uma string phoneNumber e um Guid excludingContactId. |
+| Origem      | Sistema. |
+| Destino     | Estrutura de dados (lista de contatos). |
+| Ação        | O sistema verifica se o número de celular fornecido já existe em qualquer contato, excluindo o contato especificado pelo excludingContactId. Se o número já existir, retorna true; caso contrário, retorna false. |
+| Pré-condição| A lista de contatos deve estar carregada na memória. |
+| Pós-condição| O sistema retorna um booleano indicando a existência ou não do número de celular. |
+| Efeitos colaterais | Nenhum. |
+
+
 ## RF04. Editar Contato
 ![Diagrama de Casos de Uso.](https://i.ibb.co/5MPyTZ0/Diagram-Sequencia-Edit-Contact.png)
 
