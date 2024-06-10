@@ -33,6 +33,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | **Pós-condição:**     |                                                                                                                                                                                                 |
 | **Efeitos colaterais:**| O contato deve desaparecer da agenda.                                                                                                                                                          |
 
+![Diagrama de Casos de Uso.](https://ibb.co/fQN7X8D)
 
 ## Requisitos não Funcionais
 
