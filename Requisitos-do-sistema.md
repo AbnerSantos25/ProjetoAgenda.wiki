@@ -7,6 +7,18 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 ## Requisitos Funcionais
 ## RF01 - Adicionar Contato
 
+| Função       | Adicionar contato                                      |
+|--------------|--------------------------------------------------------|
+| Descrição    | Adiciona um novo contato à agenda.                     |
+| Entradas     | Um objeto do tipo Contact.                             |
+| Origem       | Usuário.                                               |
+| Destino      | Estrutura de dados (lista de contatos).                |
+| Ação         | O sistema valida o novo contato, verifica se o número de celular já existe, adiciona o contato à agenda e grava os dados atualizados no arquivo. |
+| Pré-condição | O arquivo da agenda deve existir e ser legível.        |
+| Pós-condição | O novo contato é adicionado à agenda.                  |
+| Efeitos colaterais | A agenda é atualizada com o novo contato.        |
+
+
 | Função:      | Insere um novo contato na agenda.                                                                                                                                                                                                                       |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição:   | Valida se esse Usuário já possui uma lista de contatos (documento .json), se sim, ele adiciona o contato em sua lista. Se não haver uma lista de contato para esse Usuário, ele retorna uma exceção.                                                         |
