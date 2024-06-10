@@ -33,6 +33,8 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | Pós-condição| O sistema retorna um booleano indicando a existência ou não do número de celular. |
 | Efeitos colaterais | Nenhum. |
 
+![Diagrama de Casos de Uso.](https://i.ibb.co/G7k9kPD/Valida-Duplicidade.png)
+
 
 ## RF04. Editar Contato
 ![Diagrama de Casos de Uso.](https://i.ibb.co/5MPyTZ0/Diagram-Sequencia-Edit-Contact.png)
