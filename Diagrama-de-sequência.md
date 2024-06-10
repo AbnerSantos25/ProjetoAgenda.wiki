@@ -1,1 +1,0 @@
-Diagrama de sequência de todos os requisitos:
