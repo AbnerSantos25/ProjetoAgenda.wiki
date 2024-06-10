@@ -53,6 +53,19 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 
 ## RF04. Editar Contato
+
+| Função       | Editar contato                                       |
+|--------------|------------------------------------------------------|
+| Descrição    | Edita um contato existente na agenda, atualizando suas informações. |
+| Entradas     | Um objeto do tipo Contact.                           |
+| Origem       | Usuário.                                             |
+| Destino      | Estrutura de dados (lista de contatos).              |
+| Ação         | O usuário edita um contato existente. O sistema valida o contato, verifica a duplicidade de números, atualiza as informações do contato e grava os dados atualizados no arquivo. |
+| Pré-condição | O contato deve existir na agenda e o arquivo da agenda deve estar presente e legível. |
+| Pós-condição | As informações do contato são atualizadas na agenda. |
+| Efeitos colaterais | O contato atualizado substitui o contato antigo na agenda. |
+
+
 ![Diagrama de Casos de Uso.](https://i.ibb.co/5MPyTZ0/Diagram-Sequencia-Edit-Contact.png)
 
 
