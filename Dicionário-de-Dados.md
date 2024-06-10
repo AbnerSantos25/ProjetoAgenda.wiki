@@ -1,10 +1,16 @@
 
 # AddressBook
-| Campo       | Tipo de Dado | Nulo | Chave Primária | Chave Estrangeira | Descrição                                      |
-|-------------|--------------|------|----------------|-------------------|------------------------------------------------|
-| Id          | GUID         | Não  | Sim (Exclusivo)| Não               | Identificador único do livro de endereços.     |
-| UserName    | String       | Não  | Não            | Não               | Nome de usuário associado ao livro de endereços. |
-| Contacts    | List<Contact>| Não  | Não            | Não               | Lista de contatos associados ao livro de endereços. Cada contato é representado por um objeto da classe `Contact`. |
+| Campo       | Descrição                                                             | Tipo           |
+|-------------|-----------------------------------------------------------------------|----------------|
+| Contacts    | Lista de contatos armazenados no livro de endereços.                   | List<Contact>  |
+
+| Método                           | Descrição                                                                                                 | Parâmetros                                     | Retorno   |
+|----------------------------------|-----------------------------------------------------------------------------------------------------------|-------------------------------------------------|-----------|
+| AddContact                       | Adiciona um novo contato à lista de contatos.                                                             | `newContact`: Contact                          | void      |
+| RemoveContact                    | Remove um contato da lista de contatos pelo ID do contato.                                                 | `contactId`: Guid                              | void      |
+| MobilePhoneAlreadyExists         | Verifica se existe algum número de celular duplicado na lista de contatos.                                | `phoneNumber`: string                           | bool      |
+| MobilePhoneAlreadyExists (overload)| Verifica se existe algum número de celular duplicado na lista de contatos, excluindo um contato específico.| `phoneNumber`: string, `excludingContactId`: Guid | bool      |
+
 
 # Entity
 
