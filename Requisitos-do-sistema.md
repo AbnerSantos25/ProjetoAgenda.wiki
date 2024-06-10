@@ -5,7 +5,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 ![Diagrama de Classes.](https://i.ibb.co/NjnFS7p/Diagrama-De-Classes.png)
 
 ## Requisitos Funcionais
-### RF01 - Adicionar Contato
+## RF01 - Adicionar Contato
 
 | Função:      | Insere um novo contato na agenda.                                                                                                                                                                                                                       |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -35,7 +35,7 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/G7k9kPD/Valida-Duplicidade.png)
 
-RF03. Visualizar Contato
+## RF03. Visualizar Contato
 
 | Função       | Mostrar mais informações do contato                                      |
 |--------------|---------------------------------------------------------------------------|
