@@ -81,7 +81,6 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 | Pré-condição | O arquivo da agenda deve existir e ser legível. O contato deve existir na agenda. |
 | Pós-condição | O contato é removido da agenda.                        |
 | Efeitos colaterais | O contato desaparece da agenda.                  |
-                |
 
 
 
