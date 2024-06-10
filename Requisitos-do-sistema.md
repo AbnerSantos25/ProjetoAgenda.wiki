@@ -20,6 +20,10 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/KbrsvTD/Diagram-Sequencia-ADDContatos.png)
 
+RF04. Editar Contato
+![Diagrama de Casos de Uso.](https://i.ibb.co/5MPyTZ0/Diagram-Sequencia-Edit-Contact.png)
+
+
 ## RF05 - Excluir contato
 
 | **Função:**           | Deletar contato                                                                                                                                                                                |
