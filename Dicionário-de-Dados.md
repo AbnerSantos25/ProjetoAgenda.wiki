@@ -1,15 +1,13 @@
 
 # AddressBook
-| Campo       | Descrição                                                             | Tipo           |
-|-------------|-----------------------------------------------------------------------|----------------|
-| Contacts    | Lista de contatos armazenados no livro de endereços.                   | List<Contact>  |
+| Campo                    | Tipo de Dado       | Nulo | Chave Primária | Chave Estrangeira | Descrição                                                             |
+|--------------------------|--------------------|------|----------------|-------------------|-----------------------------------------------------------------------|
+| Contacts                 | List<Contact>      | Não  | Não            | Não               | Lista de contatos armazenados no livro de endereços.                   |
+| AddContact               | Método             | N/A  | N/A            | N/A               | Adiciona um novo contato à lista de contatos.                         |
+| RemoveContact            | Método             | N/A  | N/A            | N/A               | Remove um contato da lista de contatos pelo ID do contato.             |
+| MobilePhoneAlreadyExists | Método             | N/A  | N/A            | N/A               | Verifica se existe algum número de celular duplicado na lista de contatos. |
+| MobilePhoneAlreadyExists (overload) | Método | N/A  | N/A            | N/A               | Verifica se existe algum número de celular duplicado na lista de contatos, excluindo um contato específico. |
 
-| Método                           | Descrição                                                                                                 | Parâmetros                                     | Retorno   |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------|-------------------------------------------------|-----------|
-| AddContact                       | Adiciona um novo contato à lista de contatos.                                                             | `newContact`: Contact                          | void      |
-| RemoveContact                    | Remove um contato da lista de contatos pelo ID do contato.                                                 | `contactId`: Guid                              | void      |
-| MobilePhoneAlreadyExists         | Verifica se existe algum número de celular duplicado na lista de contatos.                                | `phoneNumber`: string                           | bool      |
-| MobilePhoneAlreadyExists (overload)| Verifica se existe algum número de celular duplicado na lista de contatos, excluindo um contato específico.| `phoneNumber`: string, `excludingContactId`: Guid | bool      |
 
 
 # Entity
