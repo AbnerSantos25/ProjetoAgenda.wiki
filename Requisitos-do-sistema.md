@@ -35,6 +35,22 @@ A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
 
 ![Diagrama de Casos de Uso.](https://i.ibb.co/G7k9kPD/Valida-Duplicidade.png)
 
+RF03. Visualizar Contato
+
+| Função       | Mostrar mais informações do contato                                      |
+|--------------|---------------------------------------------------------------------------|
+| Descrição    | Redireciona o usuário para a página de detalhes do contato e exibe suas informações. |
+| Entradas     | Um objeto do tipo Contact.                                                |
+| Origem       | Usuário.                                                                  |
+| Destino      | Navegador (via NavigationManager).                                        |
+| Ação         | O usuário seleciona um contato e o sistema redireciona para a página de detalhes do contato, exibindo o nome e os números de telefone. |
+| Pré-condição | O contato deve existir na agenda e o sistema deve estar em execução.      |
+| Pós-condição | A página de detalhes do contato é exibida ao usuário.                     |
+| Efeitos colaterais | Nenhum.                                                             |
+
+
+![Diagrama de Casos de Uso.](https://i.ibb.co/GdtbMNY/Informacao-De-Contato.png)
+
 
 ## RF04. Editar Contato
 ![Diagrama de Casos de Uso.](https://i.ibb.co/5MPyTZ0/Diagram-Sequencia-Edit-Contact.png)
